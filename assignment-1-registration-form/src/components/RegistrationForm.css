@@ -1,0 +1,102 @@
+.registration-form {
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, -apple-system, sans-serif;
+  text-align: left;
+}
+
+.registration-form h1 {
+  font-size: 22px;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease;
+}
+
+.form-field input:focus {
+  border-color: #6366f1;
+}
+
+.form-field input.input-error {
+  border-color: #e11d48;
+}
+
+.form-field input:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.error-text {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: #e11d48;
+}
+
+.registration-form button[type="submit"] {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: #6366f1;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.registration-form button[type="submit"]:hover:not(:disabled) {
+  background: #4f46e5;
+}
+
+.registration-form button[type="submit"]:disabled {
+  background: #a5a6f0;
+  cursor: not-allowed;
+}
+
+.status-message {
+  margin-top: 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  text-align: center;
+}
+
+.status-message.success {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.status-message.error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
